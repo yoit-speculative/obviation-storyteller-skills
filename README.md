@@ -92,6 +92,10 @@ Agent Skills については[公式ドキュメント](https://code.claude.com/d
 
 このリポジトリは、上記の著者・団体とは関係のない個人の制作物です。
 
+## 作者
+
+[yoit-speculative](https://github.com/yoit-speculative)
+
 ## ライセンス
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で公開します。引用・参照している外部の著作物の権利は、それぞれの権利者に帰属します。
